@@ -1,0 +1,29 @@
+=== Inicio de prueba: 2026-06-19T08:32:47.993805500 ===
+Ejercicio 17 - Capturas con fecha y hora en Demoblaze
+Etapa 1 capturada: Página de inicio | Ruta: Capturas_Ej17/etapa1_inicio_*.png
+Etapa 2 capturada: Producto seleccionado
+Elemento 1 capturado: Nombre del producto - Samsung galaxy s6
+Elemento 2 capturado: Precio - $360 *includes tax
+=== Inicio de prueba: 2026-06-19T10:09:12.134462100 ===
+Ejercicio 17 - Capturas con fecha y hora en Demoblaze
+Etapa 1 capturada: Página de inicio | Ruta: C:\Users\Nick\IdeaProjects\ejercicios_clase\Capturas_Ej17\etapa1_inicio_20260619_100917.png
+Etapa 2 capturada: Producto seleccionado | Ruta: C:\Users\Nick\IdeaProjects\ejercicios_clase\Capturas_Ej17\etapa2_producto_20260619_100934.png
+Elemento 1 capturado: Nombre del producto - Samsung galaxy s6 | Ruta: C:\Users\Nick\IdeaProjects\ejercicios_clase\Capturas_Ej17\elem1_nombre_producto_20260619_100934.png
+Elemento 2 capturado: Precio - $360 *includes tax | Ruta: C:\Users\Nick\IdeaProjects\ejercicios_clase\Capturas_Ej17\elem2_precio_20260619_100935.png
+Etapa 3 capturada: Producto agregado al carrito | Ruta: C:\Users\Nick\IdeaProjects\ejercicios_clase\Capturas_Ej17\etapa3_agregar_carrito_20260619_100936.png
+Etapa 4 capturada: Vista del carrito | Ruta: C:\Users\Nick\IdeaProjects\ejercicios_clase\Capturas_Ej17\etapa4_carrito_20260619_100937.png
+ERROR: Elemento 3 (tabla del carrito) no encontrado -> unknown error: unhandled inspector error: {"code":-32000,"message":"Cannot take screenshot with 0 height."}
+  (Session info: chrome=149.0.7827.155)
+Build info: version: '4.44.0', revision: 'da2039bd14*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dae61ff2d8819faa019dd6dba4d19dcb, elementScreenshot {id=f.959464D904BAC7EB3D57568451FC63AD.d.2B61B8C8B4B1472C9291CF198F8540E2.e.175}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.155, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\Nick\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50577}, goog:processID: 10336, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50577/devtoo..., se:cdpVersion: 149.0.7827.155, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (dae61ff2d8819faa019dd6dba4d19dcb)] -> id: tbodyid]
+Session ID: dae61ff2d8819faa019dd6dba4d19dcb
+Elemento 4 capturado: Total del carrito - 360 | Ruta: C:\Users\Nick\IdeaProjects\ejercicios_clase\Capturas_Ej17\elem4_total_20260619_100938.png
+Etapa 5 capturada: Regreso a la página de inicio | Ruta: C:\Users\Nick\IdeaProjects\ejercicios_clase\Capturas_Ej17\etapa5_regreso_inicio_20260619_100938.png
+Elemento 5 capturado: Barra de navegación | Ruta: C:\Users\Nick\IdeaProjects\ejercicios_clase\Capturas_Ej17\elem5_navbar_20260619_100938.png
+RESULTADO: Todas las capturas guardadas con fecha y hora en la carpeta: C:\Users\Nick\IdeaProjects\ejercicios_clase\Capturas_Ej17
+=== Fin de prueba: 2026-06-19T10:09:38.912012900 ===
+

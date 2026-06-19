@@ -1,0 +1,11 @@
+=== Inicio de prueba: 2026-06-19T07:50:17.365765800 ===
+Ejercicio 10 - Registro de usuario en Automation Exercise
+Página de inicio cargada
+Formulario de registro visible
+Campo nombre encontrado
+Campo correo encontrado
+Botón Signup encontrado
+Datos ingresados - Nombre: UsuarioPrueba | Correo: usuarioprueba@correofalso.com
+Contraseña: no se registra por seguridad
+=== Fin de prueba: 2026-06-19T07:50:28.309929200 ===
+

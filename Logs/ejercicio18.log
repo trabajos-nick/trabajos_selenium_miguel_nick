@@ -1,0 +1,12 @@
+=== Inicio de prueba: 2026-06-19T08:35:13.976165900 ===
+Ejercicio 18 - Reporte de navegación completa en Demoblaze
+Sección: 01_Inicio | URL: https://www.demoblaze.com/ | Hora: 08:35:18
+  -> Elemento capturado: a | Texto: PRODUCT STORE
+Sección: 02_Phones | URL: https://www.demoblaze.com/# | Hora: 08:35:21
+  -> Elemento capturado: a | Texto: Samsung galaxy s6
+Sección: 03_Laptops | URL: https://www.demoblaze.com/# | Hora: 08:35:23
+  -> Elemento capturado: a | Texto: Sony vaio i5
+Sección: 04_Monitors | URL: https://www.demoblaze.com/# | Hora: 08:35:26
+  -> Elemento capturado: a | Texto: Apple monitor 24
+Sección: 05_Cart | URL: https://www.demoblaze.com/cart.html | Hora: 08:35:29
+  -> Elemento capturado: tbody | Texto: 

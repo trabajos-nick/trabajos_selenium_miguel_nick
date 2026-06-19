@@ -1,0 +1,3 @@
+Palabra buscada: Selenium
+URL cargada: https://es.wikipedia.org/wiki/Selenium
+Resultado encontrado: Selenium

@@ -1,0 +1,9 @@
+Inicio del proceso de compra
+Pagina inicial cargada
+Producto seleccionado: Samsung galaxy s6
+Clic realizado en Add to cart
+Producto agregado al carrito
+Ingreso al carrito
+Formulario de compra abierto
+Formulario de compra diligenciado
+Compra finalizada

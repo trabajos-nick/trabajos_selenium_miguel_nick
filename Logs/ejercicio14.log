@@ -1,0 +1,41 @@
+=== Inicio de prueba: 2026-06-19T08:17:11.352996800 ===
+Ejercicio 14 - Validación de elementos del login en OrangeHRM
+Pantalla de login cargada correctamente
+Logo encontrado: Visible
+Campo usuario encontrado: Visible
+Campo contraseña encontrado: Visible
+Botón Login encontrado: Visible
+=== Inicio de prueba: 2026-06-19T09:12:19.254860300 ===
+Ejercicio 14 - Validación de elementos del login en OrangeHRM
+Pantalla de login cargada correctamente
+Logo encontrado: Visible
+Campo usuario encontrado: Visible
+Campo contraseña encontrado: Visible
+Botón Login encontrado: Visible
+ERROR: Enlace de recuperación no encontrado -> Expected condition failed: waiting for visibility of element found by By.xpath: //p[contains(text(),'Forgot')], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//p[contains(text(),'Forgot')]"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.44.0', revision: 'da2039bd14*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.155, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\Nick\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49683}, goog:processID: 544, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49683/devtoo..., se:cdpVersion: 149.0.7827.155, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 471213d4a220e56217fafca4a8ea7b4a
+RESULTADO: Validación de elementos del login finalizada
+=== Fin de prueba: 2026-06-19T09:12:39.435829400 ===
+
+=== Inicio de prueba: 2026-06-19T09:15:10.755033600 ===
+Ejercicio 14 - Validación de elementos del login en OrangeHRM
+Pantalla de login cargada correctamente
+Logo encontrado: Visible
+Campo usuario encontrado: Visible
+Campo contraseña encontrado: Visible
+Botón Login encontrado: Visible
+ERROR: Enlace de recuperación no encontrado -> Expected condition failed: waiting for visibility of element found by By.xpath: //p[contains(text(),'Forgot')], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//p[contains(text(),'Forgot')]"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.44.0', revision: 'da2039bd14*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.155, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\Nick\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49726}, goog:processID: 15240, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49726/devtoo..., se:cdpVersion: 149.0.7827.155, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ebaed27fb039c8e599d2ca9822416d68
+RESULTADO: Validación de elementos del login finalizada
+=== Fin de prueba: 2026-06-19T09:15:31.160108900 ===
+

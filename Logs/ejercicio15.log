@@ -1,0 +1,25 @@
+=== Inicio de prueba: 2026-06-19T08:18:05.545191 ===
+Ejercicio 15 - Inicio de sesión correcto en OrangeHRM
+Pantalla de login cargada
+Usuario ingresado: Admin
+Contraseña ingresada (no se registra en el log)
+Botón Login encontrado - haciendo clic
+Autenticación exitosa - Panel principal cargado
+Título del dashboard: Dashboard
+Menú lateral cargado correctamente
+RESULTADO: Autenticación exitosa y carga del panel verificada
+=== Fin de prueba: 2026-06-19T08:18:34.231553400 ===
+
+=== Inicio de prueba: 2026-06-19T09:19:38.293990800 ===
+Ejercicio 15 - Inicio de sesión correcto en OrangeHRM
+Pantalla de login cargada
+Usuario ingresado: Admin
+Contraseña ingresada (no se registra el valor en el log)
+Captura de datos ingresados realizada
+Botón Login encontrado - haciendo clic
+Autenticación exitosa - Panel principal cargado
+Título del dashboard encontrado: Dashboard
+Menú lateral encontrado: Visible
+RESULTADO: Autenticación exitosa y carga del panel verificada
+=== Fin de prueba: 2026-06-19T09:19:45.569551700 ===
+

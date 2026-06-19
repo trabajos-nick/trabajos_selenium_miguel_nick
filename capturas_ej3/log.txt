@@ -1,0 +1,4 @@
+Inicio del proceso de login
+Datos ingresados: usuario y contraseña incorrectos
+Intento de login realizado
+Error mostrado: Invalid credentials

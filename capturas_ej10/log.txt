@@ -1,0 +1,2 @@
+Inicio del proceso de registro
+Datos principales usados: nombre=Juan Perez, email=juanperez1781824197873@gmail.com

@@ -1,0 +1,16 @@
+=== Inicio de prueba: 2026-06-19T08:36:49.675191400 ===
+Ejercicio 19 - Validación de alerta en Demoblaze
+Estado inicial capturado antes de generar la alerta
+Producto encontrado: Samsung galaxy s6
+Botón 'Add to cart' encontrado y capturado
+=== Inicio de prueba: 2026-06-19T10:11:51.548534500 ===
+Ejercicio 19 - Validación de alerta en Demoblaze
+Estado inicial capturado antes de generar la alerta
+Producto encontrado: Samsung galaxy s6
+Botón 'Add to cart' encontrado y capturado
+Clic en 'Add to cart' ejecutado
+ALERTA CAPTURADA: Product added
+Alerta aceptada. Estado posterior capturado.
+RESULTADO: Texto de la alerta registrado: "Product added"
+=== Fin de prueba: 2026-06-19T10:11:58.505566100 ===
+

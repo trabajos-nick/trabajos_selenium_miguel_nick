@@ -1,0 +1,22 @@
+=== Inicio de prueba: 2026-06-19T07:54:13.558706300 ===
+Ejercicio 12 - Compra con datos incompletos en Demoblaze
+Página de inicio cargada
+Producto Samsung Galaxy S6 encontrado
+Alerta al agregar: Product added
+Carrito abierto con producto
+Botón Place Order encontrado
+Formulario de compra abierto con campos vacíos
+RESULTADO: No se mostró alerta, pero la compra no se procesó
+=== Fin de prueba: 2026-06-19T07:54:25.392842800 ===
+
+=== Inicio de prueba: 2026-06-19T07:55:11.119220100 ===
+Ejercicio 12 - Compra con datos incompletos en Demoblaze
+Página de inicio cargada
+Producto Samsung Galaxy S6 encontrado
+Alerta al agregar: Product added
+Carrito abierto con producto
+Botón Place Order encontrado
+Formulario de compra abierto con campos vacíos
+RESULTADO: No se mostró alerta, pero la compra no se procesó
+=== Fin de prueba: 2026-06-19T07:55:23.231577800 ===
+
